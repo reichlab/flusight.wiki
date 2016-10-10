@@ -2,30 +2,30 @@
 
 > Many of the specifications listed here are not implemented and are *just* planned as of now so can change as the development proceeds.
 
-Flusight is a static flu prediction visualizer that works by using submission files for *[link the competition here]*. Once built, the initial application will take submission files arranged in the directory `./data` according to the model/team. Here is a sample structure:
+Flusight is a static flu prediction visualizer that works by using submission files for *[link the competition here]*. Once built, the initial application will take submission files arranged in the directory `./data` as *season* → *model* → *epidemic week*. Here is a sample structure:
 
 ```
 .
-|-- season-one
+|-- 2014-2015
 |   |-- model-a
-|   |   |-- abc-yyyy-mm-dd.csv
-|   |   `-- xyz-yyyy-mm-dd.csv
+|   |   |-- 201440.csv
+|   |   `-- 201441.csv
 |   |-- model-b
-|   |   |-- abc-yyyy-mm-dd.csv
-|   |   `-- xyz-yyyy-mm-dd.csv
+|   |   |-- 201440.csv
+|   |   `-- 201441.csv
 |   `-- model-c
-|       |-- abc-yyyy-mm-dd.csv
-|       `-- xyz-yyyy-mm-dd.csv
-`-- season-two
+|       |-- 201440.csv
+|       `-- 201441.csv
+`-- 2015-2016
     |-- model-a
-    |   |-- abc-yyyy-mm-dd.csv
-    |   `-- xyz-yyyy-mm-dd.csv
+    |   |-- 201501.csv
+    |   `-- 201502.csv
     |-- model-b
-    |   |-- abc-yyyy-mm-dd.csv
-    |   `-- xyz-yyyy-mm-dd.csv
+    |   |-- 201501.csv
+    |   `-- 201502.csv
     `-- model-c
-        |-- abc-yyyy-mm-dd.csv
-        `-- xyz-yyyy-mm-dd.csv
+        |-- 201501.csv
+        `-- 201502.csv
 ```
 
 > **Old submission notes**: There are scripts for converting old submission files to new ones in `./scripts`. The preprocessing steps will be eventually automated in the `npm run parse` step of deployment.
