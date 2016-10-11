@@ -32,4 +32,4 @@ Flusight is a static flu prediction visualizer that works by using submission fi
 
 Running `npm run parse` (see the project's [README](https://github.com/reichlab/flusight/blob/master/README.md)) will parse visualization data from these files along with the actual flu data using the [delphi-epidata](https://github.com/undefx/delphi-epidata) API to make a final json file in `./src/assets`. This will be used by the application for charting.
 
-A tentative schema for the final json object built is present [here](https://github.com/reichlab/flusight/blob/master/data/schema.json).
+A tentative schema for the final json object built is present [here](https://github.com/reichlab/flusight/blob/master/src/assets/schema.json).
