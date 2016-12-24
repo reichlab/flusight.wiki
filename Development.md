@@ -36,7 +36,7 @@ The aim of this step is to generate a `data.json` file in `./src/assets/`. This 
   Reads CSV files and collects actual data from [delpi-epidata](https://github.com/undefx/delphi-epidata) API. Merges every other static information, calculates stats and generates `data.json`.
 
 ## Visualization
-The main application is written using [Vue.js](https://vuejs.org/) + [Vuex](https://vuex.vuejs.org/en/). More specifically, it uses vue `v1` and vuex `v2` as of now and will most probably be ported to Vue v2. [Bulma](http://bulma.io/) is used as the CSS framework. Visualizations use [D3](https://d3js.org/) and [datamaps](https://datamaps.github.io/), for map. Check the version of packages in `./package.json` for getting the exact package documentation.
+The main application is written using [Vue.js](https://vuejs.org/) + [Vuex](https://vuex.vuejs.org/en/). More specifically, it uses vue `v1` and vuex `v2` as of now and will most probably be ported to Vue `v2`. [Bulma](http://bulma.io/) is used as the CSS framework. Visualizations use [D3](https://d3js.org/) and [datamaps](https://datamaps.github.io/). Check the version of packages in `./package.json` for getting the exact package documentation.
 
 The application, right now, is a mix of reactive Vue style code and imperative event-based code using D3. Current directory structure in `./src` is described below:
 
