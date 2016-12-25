@@ -1,5 +1,3 @@
-# Workflow and Usage Instructions
-
 Flusight is a static flu prediction visualizer that works by using submission files for CDC FluSight Challenge. The application takes submission files arranged in the directory `./data` as *season* → *model* → *epidemic week* files.
 
 > Submission files in old (wide) format should have an additional trailing '.wide' extension to the file names. These will be converted to newer format automatically.
