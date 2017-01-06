@@ -14,10 +14,11 @@ Here is a quick rundown of directory structure, read on to know more:
 - `./data` contains submission files to be used by the backend parsing step.
 - `./scripts` has backend node scripts.
 - `./src` contains the main visualization code.
+- `./test` contains tests.
 
 ## Backend parsing
 
-The aim of this step is to generate a `data.json` file in `./src/assets/`. This is done via helper scripts present in `./scripts`. This step can be skipped if you are creating `data.json` on your own, in which case you should validate your file with [json-schema](http://json-schema.org/) available at `./src/assets/schema.json`. The invokable scripts for for this step are:
+The aim of this step is to generate a `data.json` file in `./src/assets/`. This is done via helper scripts present in `./scripts`. This step can be skipped if you are creating `data.json` on your own, in which case you should validate your file with [json-schema](http://json-schema.org/) available at `./schema/schema.json` (`yarn run test` covers this validation). The invokable scripts for for this step are:
 
 - `yarn run get-baseline`
 
@@ -29,11 +30,15 @@ The aim of this step is to generate a `data.json` file in `./src/assets/`. This 
 
 - `yarn run generate-schema`
 
-  Generates scheme file for the present data.json using [json-schema-generator](https://www.npmjs.com/package/json-schema-generator).
+  Generates scheme file for the present data.json using [json-schema-generator](https://www.npmjs.com/package/json-schema-generator). *Using this enforces the schema which might not be what the visualizer expects. This is for quick bootstrapping only.*
 
-- `yarn parse`
+- `yarn run parse`
 
-  Reads CSV files and collects actual data from [delpi-epidata](https://github.com/undefx/delphi-epidata) API. Merges every other static information, calculates stats and generates `data.json`.
+  Reads CSV files and collects actual data from [delpi-epidata](https://github.com/cmu-delphi/delphi-epidata) API. Merges every other static information, calculates stats and generates `data.json`.
+
+- `yarn run test`
+
+  Runs tests for this step.
 
 ## Visualization
 The main application is written using [Vue.js](https://vuejs.org/) + [Vuex](https://vuex.vuejs.org/en/). More specifically, it uses vue `v1` and vuex `v2` as of now and will most probably be ported to Vue `v2`. [Bulma](http://bulma.io/) is used as the CSS framework. Visualizations use [D3](https://d3js.org/) and [datamaps](https://datamaps.github.io/). Check the version of packages in `./package.json` for getting the exact package documentation.
