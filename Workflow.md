@@ -51,6 +51,6 @@ Here is a sample structure for `./data`:
         `-- meta.yaml
 ```
 
-Running `yarn run parse` (see the project's [README](https://github.com/reichlab/flusight/blob/master/README.md)) will parse visualization data from these files along with the actual flu data using the [delphi-epidata](https://github.com/undefx/delphi-epidata) API to make a final json file (`data.json`) in `./src/assets`. This will be used by the application for charting. Some other metadata is also injected in `data.json` from `./config.yaml`.
+Running `yarn run parse` (see the project's [README](https://github.com/reichlab/flusight/blob/master/README.md)) will parse visualization data from these files along with the actual flu data using the [delphi-epidata](https://github.com/cmu-delphi/delphi-epidata) API to make a final json file (`data.json`) in `./src/assets`. This will be used by the application for charting. Some other metadata is also injected in `data.json` from `./config.yaml`. Follow this by `yarn run test` and `yarn run build` to generate the static website in `./dist`
 
-In case you are going to develop your own data ingestion backend for generating `data.json`, look over the schema file `./src/assets/schema.json`. Also see the development wiki [here](https://github.com/reichlab/flusight/wiki/Development).
+In case you are going to develop your own data ingestion backend for generating `data.json`, look over the schema file `./schema/schema.json`. Also see the development wiki [here](https://github.com/reichlab/flusight/wiki/Development).
