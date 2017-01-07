@@ -2,11 +2,11 @@ Developing flusight involves two main steps:
 
 1. [Backend parsing](#backend-parsing)
 
-  Collecting real time data and parsing CSV submission files to generate a single data asset for visualization.
+  Collecting real time data and parsing CSV submission files to generate a single data asset (`./src/assets/data.json`) for visualization.
 
 2. [Visualization](#visualization)
 
-  Actually visualizing the data.
+  Actually visualizing the data from `./src/assets/data.json`.
 
 Here is a quick rundown of directory structure, read on to know more:
 
