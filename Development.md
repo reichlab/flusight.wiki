@@ -18,7 +18,7 @@ Here is a quick rundown of directory structure, read on to know more:
 
 ## Backend parsing
 
-The aim of this step is to generate a `data.json` file in `./src/assets/`. This is done via helper scripts present in `./scripts`. This step can be skipped if you are creating `data.json` on your own, in which case you should validate your file with [json-schema](http://json-schema.org/) available at `./schema/schema.json` (`yarn run test` covers this validation). The invokable scripts for for this step are:
+The aim of this step is to generate a `data.json` file in `./src/assets/`. This is done via helper scripts present in `./scripts`. This step can be skipped if you are creating `data.json` on your own, in which case you should validate your file with [json-schema](http://json-schema.org/) available at `./schema/schema.json` (`yarn run test` covers this validation). The invokable scripts for this step are:
 
 - `yarn run get-baseline`
 
