@@ -1,3 +1,5 @@
+[![DOI Badge](https://zenodo.org/badge/69420249.svg)](http://doi.org/10.5281/zenodo.597145)
+
 The instance of flusight deployed at
 [http://reichlab.io/flusight](http://reichlab.io/flusight) displays live flu
 predictions for U.S.A. from [Reich Lab](http://reichlab.io) at UMass Amherst.
@@ -10,6 +12,9 @@ Initiative's
 [DELPHI group's forecast visualization
 site](http://delphi.midas.cs.cmu.edu/forecast/), and the [Columbia Prediction of
 Infectious Disease site](http://cpid.iri.columbia.edu/).
+
+Recommended Citation: 
+Tushar A, Reich NG, Ray EL. flusight: Influenza Forecasts Visualizer. 2017. DOI [10.5281/zenodo.597145](http://doi.org/10.5281/zenodo.597145).
 
 ## Visualization
 
