@@ -14,6 +14,7 @@ site](http://delphi.midas.cs.cmu.edu/forecast/), and the [Columbia Prediction of
 Infectious Disease site](http://cpid.iri.columbia.edu/).
 
 Recommended Citation: 
+
 Tushar A, Reich NG, Ray EL. flusight: Influenza Forecasts Visualizer (v2.0). 2017. DOI [10.5281/zenodo.888171](http://doi.org/10.5281/zenodo.888171).
 
 ## Visualization
