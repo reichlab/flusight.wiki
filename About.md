@@ -45,9 +45,9 @@ observed when predictions were made (dark green).
 ## Model Evaluation
 
 Basic information about models' mean performance in the current season is
-displayed in the stats panel in top right side of charts.
+displayed in the _Scores_ tab.
 
-![](http://i.imgur.com/14lPxcl.png)
+![](https://i.imgur.com/pjouBzU.png)
 
 Models are evaluated from the first prediction to the latest prediction provided
 using mean log score and mean absolute error as mentioned in the FluSight
