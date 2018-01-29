@@ -85,7 +85,3 @@ Running `yarn run parse` will then perform the necessary transformations after
 collecting actual flu data using the
 [delphi-epidata](https://github.com/cmu-delphi/delphi-epidata) API to make the
 final jsons.
-
-In case you are going to develop your own data ingestion backend for generating
-the data files, see the development wiki
-[here](https://github.com/reichlab/flusight/wiki/Development).

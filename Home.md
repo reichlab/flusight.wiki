@@ -8,5 +8,5 @@
 - [[Scoring]] page has documentation on model scoring and evaluation
   methodology.
 - Overview of the data workflow is [here](Workflow).
-- Development related information is available [here](Development).
+- Some development related information is available [here](Development).
 
