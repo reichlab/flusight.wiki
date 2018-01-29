@@ -15,7 +15,8 @@ Infectious Disease site](http://cpid.iri.columbia.edu/).
 
 Recommended Citation: 
 
-Tushar A, Reich NG, Ray EL. flusight: Influenza Forecasts Visualizer (v2.0). 2017. DOI [10.5281/zenodo.888171](http://doi.org/10.5281/zenodo.888171).
+Tushar A, Reich NG, Ray EL. flusight: Influenza Forecasts Visualizer
+(v2.0). 2017. DOI [10.5281/zenodo.888171](http://doi.org/10.5281/zenodo.888171).
 
 ## Visualization
 
@@ -52,3 +53,4 @@ Models are evaluated from the first prediction to the latest prediction provided
 using mean log score and mean absolute error as mentioned in the FluSight
 2016-17
 [guidelines](https://predict.phiresearchlab.org/post/57f3f440123b0f563ece2576).
+Exact details of various scoring metrics used is in the [[Scoring]] page.
