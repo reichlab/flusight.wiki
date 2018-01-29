@@ -2,7 +2,7 @@
 
 > Welcome to the wiki!
 
-- To know about the instance of flusight deployed at
+- To know more about the instance of flusight deployed at
   [http://reichlab.io/flusight](http://reichlab.io/flusight), go to the
   [About](About) page.
 - [[Scoring]] page has documentation on model scoring and evaluation
