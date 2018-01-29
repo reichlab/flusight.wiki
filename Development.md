@@ -26,10 +26,11 @@ is invoked via `yarn run parse`.
 
 ## Visualization
 
-The main application is written using [Vue.js](https://vuejs.org/) +
-[Vuex](https://vuex.vuejs.org/en/). More specifically, it uses vue `v1` and vuex
-`v2`. [Bulma](http://bulma.io/) is used as the CSS framework. Visualizations use
-[D3](https://d3js.org/) and [datamaps](https://datamaps.github.io/).
+The main application code lies in `./src` and is written using
+[Vue.js](https://vuejs.org/) + [Vuex](https://vuex.vuejs.org/en/). More
+specifically, it uses vue `v1` and vuex `v2`. [Bulma](http://bulma.io/) is used
+as the CSS framework. Visualizations use [D3](https://d3js.org/) and
+[datamaps](https://datamaps.github.io/).
 
 Except the interactive map, all other visualization code is moved to a separate
 package, [d3-foresight](https://github.com/reichlab/d3-foresight). The role of
