@@ -110,7 +110,7 @@ As an example, if (for wili% based target) the bins were the following:
 
 The single bin log score will be `Math.log(0.10) = -2.3025850929940455`. Since
 we take a mean of log scores over many weeks for evaluating a model, we clip
-`Math.log(0)` to `-999` instead of its real value (`-Infinity`) so that a model
+`Math.log(0)` to `-10` instead of its real value (`-Infinity`) so that a model
 is not penalized heavily. This also helps in model comparison for cases where
 the difference between two models is only in the number of infinities they
 produce.
@@ -148,4 +148,4 @@ week ahead targets) and a window of 1 bin (total 3 bins) for week targets (onset
 and peak wk).
 
 As in the case of single bin log score, here also we clip the value of
-`Math.log(0)` to `-999` (instead of going all the way back to `-Infinity`).
+`Math.log(0)` to `-10` (instead of going all the way back to `-Infinity`).
